@@ -1,0 +1,1 @@
+USamos docker y github para manejar el proyecto
